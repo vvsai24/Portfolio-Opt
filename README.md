@@ -1,6 +1,6 @@
 # Portfolio-Opt
 
-Small quant project. Fama-French 5-factor to explain stock returns, XGBoost + RandomForest to rank stocks, BackTrader to run the backtest.
+ quant project. Fama-French 5-factor to explain stock returns, XGBoost + RandomForest to rank stocks, BackTrader to run the backtest.
 
 ## Pipeline
 
@@ -20,4 +20,4 @@ Small quant project. Fama-French 5-factor to explain stock returns, XGBoost + Ra
 - Jensen alpha: 8.6%
 - Max drawdown: -8.7%
 
-Open `Portfolio_Optimization_Full.ipynb` in Colab and run all.
+
